@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_moderation_food_classification",
+  "source_file": "ForPublish_1718_ACD.sas",
+  "source_blob_sha": "52f45b257a56f4d28ffc99f29ce60b79fac8753e",
+  "source_commit": "05bb06e1265fb124884ff16aa441e650b109f505",
+  "notes": "Day-1 moderation-food classification core lifted verbatim from ForPublish_1718_ACD.sas (DATA NHANES2 derived-variable computations + DATA NHANES3 mf_* threshold logic + PROC PRINT/FREQ). Substitution: the upstream WORK.NHANES1 built from external NHANES/FPED/FNDDS libraries + PROC IMPORT of an internal N:\\ xlsx/csv is replaced by an 8-row inline DATALINES mock at the top of script.sas, matching the food-item column shape the DATA steps read, with rows chosen to hit each mf threshold branch and the special-case foodcode/category overrides. autoexec.sas holds only run options, so script.sas is self-contained and reproduces standalone via /v1/quick. Clean run, deterministic across POSTs."
+}
